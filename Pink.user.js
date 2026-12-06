@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Twitter Pink Theme
 // @namespace    http://tampermonkey.net/
-// @version      0.25
+// @version      0.26
 // @description  Gives a cuter look to Twitter
 // @author       CuteGirlLeia
 // @match        https://x.com/*
@@ -29,8 +29,8 @@
   --Medium: #ff4a95;
   --Dark: #b7004c;
   --Transparent: #0000;
-  --White: #FFF:
-  --x-bg-primary: var(--Light)
+  --White: #FFF;
+  --x-bg-primary: var(--Light);
 }
 
 html{
