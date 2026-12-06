@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Twitter Pink Theme
 // @namespace    http://tampermonkey.net/
-// @version      0.23
+// @version      0.24
 // @description  Gives a cuter look to Twitter
 // @author       CuteGirlLeia
 // @match        https://x.com/*
