@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Twitter Pink Theme
 // @namespace    http://tampermonkey.net/
-// @version      0.26
+// @version      0.27
 // @description  Gives a cuter look to Twitter
 // @author       CuteGirlLeia
 // @match        https://x.com/*
@@ -30,7 +30,6 @@
   --Dark: #b7004c;
   --Transparent: #0000;
   --White: #FFF;
-  --x-bg-primary: var(--Light);
 }
 
 html{
@@ -757,7 +756,9 @@ html.jpdb-reader-theme-light {
 div.x-edge-fade-x{
   background-color: var(--Light);
 }
-
+div.h-full.w-full{
+  --x-bg-primary: var(--Light);
+}
 div.border{
 	background-color: var(--Light);
   border-color: var(--Medium);
